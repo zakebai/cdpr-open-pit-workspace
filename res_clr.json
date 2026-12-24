@@ -1,0 +1,22 @@
+{
+ "50_0.03": {
+  "n": 16128,
+  "class_changes": 0,
+  "max_overestimate_m": 0.0
+ },
+ "50_0.05": {
+  "n": 16128,
+  "class_changes": 0,
+  "max_overestimate_m": 0.008
+ },
+ "100_0.03": {
+  "n": 16128,
+  "class_changes": 0,
+  "max_overestimate_m": 0.0
+ },
+ "100_0.05": {
+  "n": 16128,
+  "class_changes": 0,
+  "max_overestimate_m": 0.0
+ }
+}

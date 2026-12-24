@@ -1,0 +1,28 @@
+{
+ "50": {
+  "sag_alone_35t": 78.57142857142857,
+  "sag_alone_gf_35t": 78.38256835937499,
+  "sag_alone_50t": 100.0,
+  "sag_alone_gf_50t": 100.0,
+  "sag_alone_65t": 100.0,
+  "sag_alone_gf_65t": 100.0,
+  "joint_5m": 71.42857142857143,
+  "joint_gf": 72.74169921875,
+  "payload_alone_5m": 100.0,
+  "wind_alone_5m": 100.0,
+  "tilt_alone_5m": 100.0
+ },
+ "100": {
+  "sag_alone_35t": 57.14285714285714,
+  "sag_alone_gf_35t": 58.9923095703125,
+  "sag_alone_50t": 92.85714285714286,
+  "sag_alone_gf_50t": 93.216552734375,
+  "sag_alone_65t": 100.0,
+  "sag_alone_gf_65t": 100.0,
+  "joint_5m": 50.0,
+  "joint_gf": 51.88293457031249,
+  "payload_alone_5m": 100.0,
+  "wind_alone_5m": 100.0,
+  "tilt_alone_5m": 100.0
+ }
+}

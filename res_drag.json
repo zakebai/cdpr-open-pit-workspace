@@ -1,0 +1,12 @@
+{
+ "50": {
+  "cable_drag_bound_kN": 17.1,
+  "Fw_total_kN": 28.1,
+  "gf_with_drag": 64.74914550781249
+ },
+ "100": {
+  "cable_drag_bound_kN": 19.6,
+  "Fw_total_kN": 30.7,
+  "gf_with_drag": 31.62689208984375
+ }
+}
